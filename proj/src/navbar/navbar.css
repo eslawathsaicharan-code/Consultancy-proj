@@ -1,0 +1,16 @@
+.main{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 72px;
+}
+.imag img{
+    height: 110px;
+
+}
+.list{
+    display: flex;
+    list-style: none;
+    gap: 24px;
+    font-weight: 500;
+}
